@@ -1,16 +1,16 @@
 import React from "react";
-import img1 from "../assets/Team-section/Rajat patidar.jpg";
+import img1 from "../assets/Team-section/rajat-patidar.jpg";
 import img2 from "../assets/Team-section/virat.jpg";
-import img3 from "../assets/Team-section/jacob Bethell.jpg";
-import img4 from "../assets/Team-section/krunal Pandya.jpg";
+import img3 from "../assets/Team-section/jacob-bethell.jpg";
+import img4 from "../assets/Team-section/krunal-pandya.jpg";
 import img5 from "../assets/Team-section/solt.jpg";
-import img6 from "../assets/Team-section/jitesh Sharma.jpg";
-import img7 from "../assets/Team-section/Bhuvneshwar Kumar.jpg";
-import img8 from "../assets/Team-section/Josh Hazlewood.jpg";
-import img9 from "../assets/Team-section/Tim David.jpg";
-import img10 from "../assets/Team-section/Devdutt Padikkal.jpg";
-import img11 from "../assets/Team-section/Romario Shepherd.jpg";
-import img12 from "../assets/Team-section/Suyash Sharma.jpg";
+import img6 from "../assets/Team-section/jitesh-sharma.jpg";
+import img7 from "../assets/Team-section/bhuvneshwar-Kumar.jpg";
+import img8 from "../assets/Team-section/Josh-hazlewood.jpg";
+import img9 from "../assets/Team-section/tim-david.jpg";
+import img10 from "../assets/Team-section/devdutt-padikkal.jpg";
+import img11 from "../assets/Team-section/romario-shepherd.jpg";
+import img12 from "../assets/Team-section/suyash-sharma.jpg";
 
 
 function Team() {

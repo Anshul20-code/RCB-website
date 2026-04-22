@@ -1,7 +1,7 @@
 import React from 'react'
 import king from "../assets/IconicPlayer/virat.jpg"
 import king2 from "../assets/IconicPlayer/abd.jpg"
-import king3 from "../assets/IconicPlayer/Chris Gayle.jpg"
+import king3 from "../assets/IconicPlayer/Chris-Gayle.jpg"
 
 function IconicPlayers() {
   return (
